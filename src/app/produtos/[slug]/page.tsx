@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { notFound } from "next/navigation";
 import Image from "next/image";
 import { Star, Truck, ShieldCheck, RefreshCcw, Flame, Check, Zap, Gift } from "lucide-react";
@@ -480,8 +480,6 @@ export default function ProductDetailPage({
           </div>
         </div>
       </section>
-        </div>
-      </div>
 
       {/* Sticky Buy Bar para Mobile */}
       <div className="fixed md:hidden bottom-0 left-0 right-0 p-3 bg-white/95 backdrop-blur-md border-t border-gray-200 shadow-2xl z-40 flex items-center justify-between gap-3">

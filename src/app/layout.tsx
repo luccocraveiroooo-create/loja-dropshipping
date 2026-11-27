@@ -1,16 +1,9 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { CartProvider } from "@/context/cart-context";
-import { Header } from "@/components/common/Header";
-import { Footer } from "@/components/common/Footer";
-import { CartDrawer } from "@/components/cart/CartDrawer";
-import { WhatsAppButton } from "@/components/common/WhatsAppButton";
-import { ExitIntentPopup } from "@/components/common/ExitIntentPopup";
-import { SalesNotificationToast } from "@/components/common/SalesNotificationToast";
 
 export const metadata: Metadata = {
-  title: "PrimeStore | Loja Oficial de Tecnologia e Ofertas Exclusivas",
-  description: "Encontre produtos inovadores com frete grátis, parcelamento em até 12x e garantia incondicional.",
+  title: "TikTok Auto-Video Studio | Geração de Vídeos Verticais 9:16",
+  description: "Crie vídeos virais para TikTok e Reels com narração de IA, legendas automáticas e fundos pré-salvos.",
 };
 
 export default function RootLayout({
@@ -19,17 +12,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="pt-BR">
-      <body className="min-h-screen flex flex-col justify-between antialiased">
-        <CartProvider>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
-          <CartDrawer />
-          <WhatsAppButton />
-          <ExitIntentPopup />
-          <SalesNotificationToast />
-        </CartProvider>
+    <html lang="pt-BR" className="dark">
+      <body className="min-h-screen bg-[#07090e] text-slate-100 antialiased selection:bg-[#fe2c55] selection:text-white">
+        {children}
       </body>
     </html>
   );

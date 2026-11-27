@@ -1,13 +1,5 @@
-import { HeroBanner } from "@/components/home/HeroBanner";
-import { ProductGrid } from "@/components/home/ProductGrid";
-import { SocialProof } from "@/components/home/SocialProof";
+import TikTokAutoVideoStudio from "@/components/TikTokAutoVideoStudio";
 
 export default function HomePage() {
-  return (
-    <div>
-      <HeroBanner />
-      <ProductGrid />
-      <SocialProof />
-    </div>
-  );
+  return <TikTokAutoVideoStudio />;
 }
